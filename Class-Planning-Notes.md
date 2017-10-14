@@ -6,4 +6,5 @@ In this course you will learn programming fundamentals in javascript while build
 
 # Javascript Examples
 Here are some examples of the capabilities of javascript.
+* my [own](https://gautsi.github.io/saya_coding) website for this class
 * http://www.sbs.com.au/theboat/
