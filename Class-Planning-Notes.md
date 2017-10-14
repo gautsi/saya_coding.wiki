@@ -6,6 +6,7 @@ In this course you will learn programming fundamentals in javascript while build
 * interaction
 * sound
 * data input through APIs
+
 We will use [github pages](https://pages.github.com/) to host the website and [p5js](https://p5js.org/) for graphics, sound, API and interactivity libraries.
 
 # Why Coding?
@@ -13,6 +14,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 
 # Interesting Data Sources
 * [USGS Earthquake Catalog](https://earthquake.usgs.gov/fdsnws/event/1/#methods)
+* [Open Trivia Database](https://opentdb.com/)
 
 # Javascript Examples
 Here are some examples of the capabilities of javascript.
