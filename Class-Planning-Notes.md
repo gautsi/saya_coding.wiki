@@ -18,6 +18,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 * [Common Crawl](http://commoncrawl.org/)
 * [Weather](http://openweathermap.org/)
 * [NASA](https://api.nasa.gov/api.html)
+* [Art](http://api.art.rmngp.fr/)
 
 # Javascript Examples
 Here are some examples of the capabilities of javascript.
