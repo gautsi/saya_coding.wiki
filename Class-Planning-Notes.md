@@ -19,6 +19,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 * [Weather](http://openweathermap.org/)
 * [NASA](https://api.nasa.gov/api.html)
 * [Art](http://api.art.rmngp.fr/)
+* [Two](https://www.programmableweb.com/apis) general [API](https://github.com/toddmotto/public-apis) lists
 
 # Javascript Examples
 Here are some examples of the capabilities of javascript.
