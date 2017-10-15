@@ -15,6 +15,9 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 # Interesting Data Sources
 * [USGS Earthquake Catalog](https://earthquake.usgs.gov/fdsnws/event/1/#methods)
 * [Open Trivia Database](https://opentdb.com/)
+* [Common Crawl](http://commoncrawl.org/)
+* [Weather](http://openweathermap.org/)
+* [NASA](https://api.nasa.gov/api.html)
 
 # Javascript Examples
 Here are some examples of the capabilities of javascript.
