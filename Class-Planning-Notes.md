@@ -25,3 +25,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 Here are some examples of the capabilities of javascript.
 * my [own](https://gautsi.github.io/saya_coding) website for this class
 * http://www.sbs.com.au/theboat/
+
+# Walk-through Projects
+* tic-tac-toe
+* photo filters
