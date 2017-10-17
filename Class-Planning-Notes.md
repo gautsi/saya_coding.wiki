@@ -1,4 +1,4 @@
-# Course Description
+* # Course Description
 In this course you will learn programming fundamentals in javascript while building a graphical and interactive website. Some of the skills you will learn in this class include
 * website development
 * code management
@@ -28,5 +28,5 @@ Here are some examples of the capabilities of javascript.
 
 # Walk-through Projects
 * tic-tac-toe
-** coordinate system
+..* coordinate system
 * photo filters
