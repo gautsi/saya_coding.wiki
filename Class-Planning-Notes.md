@@ -28,4 +28,5 @@ Here are some examples of the capabilities of javascript.
 
 # Walk-through Projects
 * tic-tac-toe
+** coordinate system
 * photo filters
