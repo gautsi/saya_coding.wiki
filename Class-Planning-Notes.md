@@ -19,7 +19,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 * [Weather](http://openweathermap.org/)
 * [NASA](https://api.nasa.gov/api.html)
 * [Art](http://api.art.rmngp.fr/)
-* [Stock Market] (https://iextrading.com/developer/)
+* [Stock Market](https://iextrading.com/developer/)
 * [Two](https://www.programmableweb.com/apis) general [API](https://github.com/toddmotto/public-apis) lists
 
 # Javascript Examples
