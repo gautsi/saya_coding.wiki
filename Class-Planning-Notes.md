@@ -24,6 +24,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 * [Stock Market](https://iextrading.com/developer/)
 * [APIs from Space](http://open-notify.org/)
 * [JSON Collection](https://github.com/dariusk/corpora)
+* [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/articles/902049-data-catalog-api)
 * [Two](https://www.programmableweb.com/apis) general [API](https://github.com/toddmotto/public-apis) lists
 
 # Javascript Examples
