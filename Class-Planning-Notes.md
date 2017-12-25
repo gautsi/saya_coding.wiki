@@ -25,7 +25,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 * [APIs from Space](http://open-notify.org/)
 * [JSON Collection](https://github.com/dariusk/corpora)
 * [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/articles/902049-data-catalog-api)
-* [Two](https://www.programmableweb.com/apis) general [API](https://github.com/toddmotto/public-apis) lists
+* [Three](https://www.programmableweb.com/apis) [general](https://libraries.mit.edu/scholarly/publishing/apis-for-scholarly-resources/) [API](https://github.com/toddmotto/public-apis) lists
 
 # Javascript Examples
 Here are some examples of the capabilities of javascript.
