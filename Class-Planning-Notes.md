@@ -22,6 +22,7 @@ We will use [github pages](https://pages.github.com/) to host the website and [p
 * [giphy](https://developers.giphy.com/explorer/)
 * [Harvard Art Museums](https://github.com/harvardartmuseums/api-docs)
 * [Stock Market](https://iextrading.com/developer/)
+* [APIs from Space](http://open-notify.org/)
 * [Two](https://www.programmableweb.com/apis) general [API](https://github.com/toddmotto/public-apis) lists
 
 # Javascript Examples
