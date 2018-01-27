@@ -17,6 +17,7 @@
 Here are some examples of the capabilities of javascript.
 * my [own](https://gautsi.github.io/saya_coding) website for this class
 * http://www.sbs.com.au/theboat/
+* https://twitter.com/sasj_nl
 
 # Walk-through Projects
 * tic-tac-toe
