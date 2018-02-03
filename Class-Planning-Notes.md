@@ -1,4 +1,5 @@
 # Interesting Data Sources
+* [NYC Open Data](https://opendata.cityofnewyork.us/)
 * [USGS Earthquake Catalog](https://earthquake.usgs.gov/fdsnws/event/1/#methods)
 * [Open Trivia Database](https://opentdb.com/)
 * [Common Crawl](http://commoncrawl.org/)
